@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+* { box-sizing: border-box; }
+
+.bg-grid {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(148,163,184,0.10) 1px, transparent 0);
+  background-size: 22px 22px;
+}
